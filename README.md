@@ -1,4 +1,4 @@
-# 📈 Stock Market Price Prediction using Machine Learning
+# 📈 Stock Market Price Prediction
 
 ## 📌 Project Overview
 
@@ -8,7 +8,7 @@ This project predicts the closing price of Apple (AAPL) stock using a Machine Le
 
 ## 🚀 Features
 
-- Download real-time historical stock data using Yahoo Finance
+- Download historical stock data using Yahoo Finance
 - Data preprocessing and feature engineering
 - 20-Day and 50-Day Moving Average calculation
 - Linear Regression Model
@@ -36,7 +36,8 @@ This project predicts the closing price of Apple (AAPL) stock using a Machine Le
 
 ## 📂 Project Structure
 
-```
+```text
+
 Stock-Market-Price-Prediction
 │
 ├── app.py
@@ -53,48 +54,52 @@ Stock-Market-Price-Prediction
 │   └── Stock_Market_Price_Prediction.ipynb
 │
 └── images
-```
 
+```markdown
 ---
 
 ## 📊 Model Performance
 
 | Metric | Value |
-|---------|-------|
-| R² Score | 0.9552 |
-| MAE | 4.19 |
-| RMSE | 5.09 |
+|---|---:|
+| R² Score | **0.9552** |
+| MAE | **4.19** |
+| RMSE | **5.09** |
+
+---
+
+## 🌐 Live Demo
+
+[🚀 Launch the Streamlit App](https://stock-market-price-prediction-3zjh3qhluxf8y5jtwsbvow.streamlit.app/)
 
 ---
 
 ## ▶️ How to Run
 
-Clone the repository
+### 1. Clone the repository
 
 ```bash
-git clone <repository-link>
-```
+git clone https://github.com/saniyasiddiqui0875-commits/Stock-Market-Price-Prediction.git
 
-Install dependencies
+## 📊 Model Performance
 
-```bash
-pip install -r requirements.txt
-```
-
-Run the Streamlit application
-
-```bash
-streamlit run app.py
-```
+| Metric | Value |
+|---|---:|
+| R² Score | **0.9552** |
+| MAE | **4.19** |
+| RMSE | **5.09** |
 
 ---
 
-## 📸 Application Screenshots
+## 🌐 Live Demo
 
-(Add screenshots here after deployment.)
+[🚀 Launch the Streamlit App](https://stock-market-price-prediction-3zjh3qhluxf8y5jtwsbvow.streamlit.app/)
 
 ---
 
-## 👩‍💻 Developed By
+## ▶️ How to Run
 
-**Saniya Siddiqui**
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/saniyasiddiqui0875-commits/Stock-Market-Price-Prediction.git
